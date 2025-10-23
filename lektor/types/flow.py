@@ -182,7 +182,7 @@ def process_flowblock_data(raw_value):
     return blocks
 
 
-class FlowType(Type):
+class FlowType():
     widget = "flow"
 
     def __init__(self, env, options):
