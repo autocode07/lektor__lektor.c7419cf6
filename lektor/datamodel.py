@@ -129,11 +129,6 @@ class PaginationConfig:
             return rv
         return None
 
-    def get_pagination_controller(self, record):
-        if not self.enabled:
-            raise RuntimeError("Pagination is disabled")
-        return Pagination(record, self)
-
     def get_pagination_query(self, record):
         items_expr = self.items
         if items_expr is None:
